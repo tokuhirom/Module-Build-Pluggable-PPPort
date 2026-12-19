@@ -46,7 +46,7 @@
             "Devel::PPPort" : "3.19",
             "Module::Build::Pluggable" : "0.03",
             "parent" : "0",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          }
       },
       "test" : {
