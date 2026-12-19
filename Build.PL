@@ -8,6 +8,8 @@ my $build = Module::Build->new(
 
     test_requires       => {
         'Test::More' => '0.98',
+        # Test::Module::Build::Pluggable works without '.' in @INC since 0.11
+        'Module::Build::Pluggable' => '0.11',
     },
     configure_requires   => { 'Module::Build' => '0.38' },
     requires             => {
