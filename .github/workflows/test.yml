@@ -21,3 +21,7 @@ jobs:
           perl-version: latest
       - run: cpanm -nq --installdeps .
       - run: prove -lrv t
+        env:
+          # Test::Module::Build::Pluggable (Module-Build-Pluggable 0.10) runs
+          # `do 'Build.PL'`, which needs '.' in @INC on Perl >= 5.26.
+          PERL_USE_UNSAFE_INC: 1
